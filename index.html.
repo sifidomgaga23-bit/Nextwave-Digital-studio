@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NextWave Digital Studio | Can customers find you?</title>
+<meta name="description" content="NextWave Digital Studio helps businesses get found online with websites. Contact us on WhatsApp, phone or email.">
+<meta name="claude:search" content="A one-page site showing business owners why a company website matters. It has a search demo that switches between having and not having a website, and a five-question self-check.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#eafaf5;--ink:#2b0f3a;--card:#fff;--blue:#b0146b;--on:#fff;--sun:#c6f54a;--line:#bcdfd4;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1c0a27;--ink:#f5ecff;--card:#2d1440;--blue:#ff82c6;--on:#1c0a27;--line:#5a356f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1c0a27;--ink:#f5ecff;--card:#2d1440;--blue:#ff82c6;--on:#1c0a27;--line:#5a356f}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,sans-serif}
+main{max-width:640px;margin:auto;padding:32px 20px}
+h1,h2{font-family:'Bricolage Grotesque',sans-serif;line-height:1.08;margin:0 0 14px}
+h1{font-size:clamp(2.4rem,10vw,4rem)}h2{font-size:1.8rem;margin-top:56px}
+.demo{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:16px;margin-top:24px}
+.search{border:1px solid var(--line);border-radius:99px;padding:8px 16px}
+.res{border-bottom:1px solid var(--line);padding:12px 4px}.res b{color:var(--blue);display:block}
+#you{background:var(--sun);color:#2b0f3a;border-radius:10px;padding:12px}#you b{color:#2b0f3a}
+h1{background:#2b0f3a;color:#c6f54a;padding:28px 22px;border-radius:48px 8px}
+button{font:600 1rem Figtree,sans-serif;background:var(--blue);color:var(--on);border:0;border-radius:99px;padding:13px 22px;margin-top:14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+dt{font-weight:600;font-size:1.15rem;border-top:2px solid var(--ink);padding-top:12px}dd{margin:4px 0 20px}
+label{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}input{width:22px;height:22px;flex:none}
+#score{font-weight:600;font-size:1.2rem}
+.out a{color:var(--blue)}
+.btn{margin:0 6px 10px 0;display:inline-block;background:var(--blue);color:var(--on);border-radius:99px;padding:13px 22px;font-weight:600;text-decoration:none}
+.f{display:block;width:100%;height:auto;margin:10px 0;padding:12px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px}
+.out{user-select:all;overflow-wrap:anywhere}
+</style><style>
+#dots{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:20;text-align:right}
+#dots summary{list-style:none;cursor:pointer;display:inline-block;width:46px;height:46px;border-radius:50%;background:var(--sun);color:#2b0f3a;font:700 26px/42px sans-serif;text-align:center}
+#dots summary::-webkit-details-marker{display:none}
+#dots div{text-align:left;width:min(280px,calc(100vw - 24px));max-height:70vh;overflow:auto;margin-top:8px;padding:16px 18px;background:var(--card);border:2px solid var(--ink);border-radius:16px}
+#dots ul{padding-left:20px;margin:8px 0 0}
+main{padding-top:68px}
+</style>
+</head><body>
+<details id="dots"><summary aria-label="Advantages of having a website">⋮</summary><div><b>Why have a website?</b><ul><li>Customers can find you online</li><li>Open day and night</li><li>Builds trust in your business</li><li>Shows your services and prices</li><li>Makes contacting you easy</li><li>You control what people see</li></ul></div></details>
+<main>
+<p><b>NextWave Digital Studio</b></p>
+<h1>Your customers are searching. Can they find you?</h1>
+<p>Before people visit, call or buy, many look online. NextWave Digital Studio can help you show up.</p>
+<p><a class="btn" href="#help">Ask NextWave for help</a></p>
+<div class="demo">
+<div class="search">🔍 businesses like yours near me</div>
+<div id="you" hidden><b>Your business</b>Open today. See prices, photos and contact details.</div>
+<div class="res"><b>Your competitor</b>Services, hours and online booking.</div>
+<div class="res"><b>Another competitor</b>Photos, reviews and directions.</div>
+<p id="msg" role="status">Without a website, you’re easy to miss.</p>
+<button id="toggle" type="button">Add your website</button>
+</div>
+<h2>What a website does for your company</h2>
+<dl>
+<dt>It works after closing time</dt><dd>Customers can check what you offer and send an enquiry at midnight or on a holiday.</dd>
+<dt>It builds trust</dt><dd>A clear, professional site shows that you’re a real business that takes its work seriously.</dd>
+<dt>It belongs to you</dt><dd>Social media rules and reach can change. On your own site, you decide what people see.</dd>
+<dt>It answers questions for you</dt><dd>Put prices, location and hours in one place and spend less time repeating them.</dd>
+<dt>It lets you grow</dt><dd>Add bookings, online orders or new branches when you’re ready.</dd>
+</dl>
+<h2>“But I already have social media”</h2>
+<p>Keep it. Social media helps people discover you. Your website is where they get the full details and decide to buy.</p>
+<h2>Is your business losing chances?</h2>
+<p>Tick everything a new customer can do online today.</p>
+<div id="checks">
+<label><input type="checkbox">Find my business by searching</label>
+<label><input type="checkbox">See what I sell and what it costs</label>
+<label><input type="checkbox">Check my hours and location</label>
+<label><input type="checkbox">See proof of my work</label>
+<label><input type="checkbox">Contact or book me in one tap</label>
+</div>
+<p id="score" role="status">0 of 5. Start with the basics: who you are and how to reach you.</p>
+<h2>Start simple</h2>
+<p>One good page with your services, photos, hours and contact button is enough to begin. NextWave Digital Studio is ready to talk it through with you.</p>
+<h2 id="help">Ask NextWave for help</h2>
+<p>Choose how you want to reach us.</p>
+<p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/27694528316?text=Hi%20NextWave%20Digital%20Studio%2C%20I%20would%20like%20help%20with%20a%20website.">WhatsApp us</a> <a class="btn" href="tel:+27694528316">Call 069 452 8316</a> <a class="btn" href="mailto:sifidomgaga23@gmail.com?subject=Website%20help">Email us</a></p>
+<p>Email: sifidomgaga23@gmail.com</p>
+<p>Or fill this in to write your message. It opens in WhatsApp when you tap send.</p>
+<input class="f" id="nm" aria-label="Your name" placeholder="Your name">
+<input class="f" id="bz" aria-label="Your business" placeholder="Your business">
+<select class="f" id="nd" aria-label="What you need"><option>a new website</option><option>an upgrade to my website</option><option>advice on where to start</option></select>
+<button type="button" id="ask">Send on WhatsApp</button>
+<p class="out" id="askOut" role="status"></p>
+<h2>Know someone who needs a website?</h2>
+<p>Recommend NextWave Digital Studio to a friend or fellow business owner.</p>
+<button type="button" id="rec">Copy a recommendation</button>
+<p class="out" id="recOut" role="status"></p>
+</main>
+<script>
+const you=document.getElementById('you'),btn=document.getElementById('toggle'),msg=document.getElementById('msg');
+btn.onclick=()=>{you.hidden=!you.hidden;const on=!you.hidden;btn.textContent=on?'Remove your website':'Add your website';msg.textContent=on?'Now you’re in the running. A good website helps people find and choose you.':'Without a website, you’re easy to miss.'};
+const boxes=[...document.querySelectorAll('#checks input')];
+document.getElementById('checks').onchange=()=>{const n=boxes.filter(b=>b.checked).length;document.getElementById('score').textContent=n+' of 5. '+(n<3?'Start with the basics: who you are and how to reach you.':n<5?'Good start. A website can close the gaps.':'Great. Keep your details fresh.')};
+const $=id=>document.getElementById(id);
+const copy=async(text,out)=>{try{await navigator.clipboard.writeText(text);$(out).textContent='Copied: '+text}catch(e){$(out).textContent=text}};
+$('ask').onclick=()=>{const t='Hi NextWave Digital Studio, my name is '+($('nm').value.trim()||'[name]')+' from '+($('bz').value.trim()||'[business]')+'. I would like help with '+$('nd').value+'.';const u='https://wa.me/27694528316?text='+encodeURIComponent(t);$('askOut').innerHTML='<a target="_blank" rel="noopener">Tap here if WhatsApp didn’t open</a>';$('askOut').firstChild.href=u;window.open(u,'_blank','noopener')};
+$('rec').onclick=()=>copy('Need a website for your business? Have a chat with NextWave Digital Studio.','recOut');
+</script></body></html>
